@@ -55,7 +55,12 @@
         // </OUTput>;
 
 // 2. Check whether a number is greater than 50.
+        // let a = 75;
 
+        // const isGreaterthan50 = a > 50;
+        // console.log(isGreaterthan50);
+
+        // <OUTput>true</OUTput>
 
 // 3. Check whether a number is between 10 and 100.
 // 4. Check whether both conditions are true using &&.
