@@ -36,31 +36,60 @@
 
 //-------------------------------------------------------------------------------------------------------------------------------//
 
-// 1. Operators
+// --------------------------------1. Operators-----------------------------------------------
 // Practice: Arithmetic, Comparison and Logical operators.
 // 1. Add, subtract, multiply and divide two numbers.
-        // const a = 5;
-        // const b = 45;
+// const a = 5;
+// const b = 45;
 
-        // console.log("Addition: ", a + b);
-        // console.log("Subtraction: ", a - b);
-        // console.log("Multiplication: ", a * b);
-        // console.log("Division: ", a / b);
+// console.log("Addition: ", a + b);
+// console.log("Subtraction: ", a - b);
+// console.log("Multiplication: ", a * b);
+// console.log("Division: ", a / b);
 
-        // <OUTput>
-        //     Addition: 50
-        //     Subtraction: -40
-        //     Multiplication: 225
-        //     Division: 0.1111111111111111
-        // </OUTput>;
+// <OUTput>
+//     Addition: 50
+//     Subtraction: -40
+//     Multiplication: 225
+//     Division: 0.1111111111111111
+// </OUTput>;
 
 // 2. Check whether a number is greater than 50.
-        // let a = 75;
+// let a = 75;
 
-        // const isGreaterthan50 = a > 50;
-        // console.log(isGreaterthan50);
+// const isGreaterthan50 = a > 50;
+// console.log(isGreaterthan50);
 
-        // <OUTput>true</OUTput>
+// <OUTput>true</OUTput>
 
 // 3. Check whether a number is between 10 and 100.
+// let a = 75;
+
+// const isBetween = a > 10 && a < 100;
+// console.log(isBetween);
+// <Output>true</Output>
+
 // 4. Check whether both conditions are true using &&.
+// let riya = 19;
+// let adult = "yes, she is 18+";
+
+// const isbellow18 = riya >= 18 && adult;
+// console.log(isbellow18);
+// <OUTput>yes, she is 18+</OUTput>;
+
+// --------------------------------2. Conditional Flow-----------------------------------------------
+// Practice: if, else if, else.
+// 1. Check whether a number is positive or negative.
+    // let num = 19;
+
+    // const isPositiveOrNegative = num >= 0 ? "positive num" : "negative num";
+    // console.log(isPositiveOrNegative);
+    // <OUtput>
+    //     positive num
+    // </OUtput>
+    
+// 2. Check whether a number is even or odd.
+
+// 3. Check whether a person is eligible to vote.
+
+// 4. Print a grade based on mark
