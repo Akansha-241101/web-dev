@@ -133,4 +133,63 @@
     // <Output>
     //     Grade A
     // </Output>
+// ----------------------------- 3. Simple Loops-------------------------------
+// Practice: for, while.
+    // 1. Print numbers from 1 to 10.
+        // for (let i = 1; i <= 10; i++) {
+        //   console.log(i);
+        // }
+        // <Output> 
+            // 1
+            // 2
+            // 3
+            // 4
+            // 5
+            // 6
+            // 7
+            // 8
+            // 9
+            // 10
+        // </Output>
     
+    // 2. Print all even numbers from 1 to 20.
+        // for (let i = 2; i <= 20; i += 2) {
+        //   console.log(i);
+        // }
+        // <Output> 
+        // 2
+        // 4
+        // 6
+        // 8
+        // 10
+        // 12
+        // 14
+        // 16
+        // 18
+        // 20
+        // </Output>
+
+    // 3. Calculate the sum of numbers from 1 to 10.
+        // let sum = 0;
+        // for (let i = 1; i <= 10; i++) {
+        //   sum += i;
+        // }
+        // console.log(sum);
+        // <Output>// 
+        // 55
+        // </Output>;
+
+    // 4. Print every item from an array using a loop.
+        // const colours = ["red", "pink", "yellow", "white", "black"];
+        // for (let i = 0; i < colours.length; i++) {
+        //   console.log(colours[i]);
+        // }
+        // <Output>
+        // red
+        // pink
+        // yellow
+        // white
+        // black
+        // </Output>    
+
+        
