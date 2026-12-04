@@ -33,3 +33,29 @@
 // for (let i = 1; i <= 10; i++) {
 //   console.log(`7 × ${i} = ${7 * i}`);
 // }
+
+//-------------------------------------------------------------------------------------------------------------------------------//
+
+// 1. Operators
+// Practice: Arithmetic, Comparison and Logical operators.
+// 1. Add, subtract, multiply and divide two numbers.
+        // const a = 5;
+        // const b = 45;
+
+        // console.log("Addition: ", a + b);
+        // console.log("Subtraction: ", a - b);
+        // console.log("Multiplication: ", a * b);
+        // console.log("Division: ", a / b);
+
+        // <OUTput>
+        //     Addition: 50
+        //     Subtraction: -40
+        //     Multiplication: 225
+        //     Division: 0.1111111111111111
+        // </OUTput>;
+
+// 2. Check whether a number is greater than 50.
+
+
+// 3. Check whether a number is between 10 and 100.
+// 4. Check whether both conditions are true using &&.
