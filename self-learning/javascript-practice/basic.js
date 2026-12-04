@@ -107,5 +107,30 @@
     // </OUTput>
 
 // 3. Check whether a person is eligible to vote.
+    // let age = 25;
+
+    // if (age >= 18) {
+    //   console.log("Eligible to vote");
+    // } else {
+    //   console.log("Not eligible to vote");
+    // }
+    // <Output>
+    //     Eligible to vote
+    // </Output>
 
 // 4. Print a grade based on mark
+    // let marks = 94;
+
+    // if (marks >= 90) {
+    //   console.log("Grade A");
+    // } else if (marks >= 75) {
+    //   console.log("Grade B");
+    // } else if (marks >= 45) {
+    //   console.log("Grade C");
+    // } else {
+    //   console.log("fail");
+    // }
+    // <Output>
+    //     Grade A
+    // </Output>
+    
